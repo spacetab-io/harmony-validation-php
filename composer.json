@@ -29,7 +29,7 @@
         "egulias/email-validator": "^2.1",
         "myclabs/php-enum": "^1.7",
         "react/promise": "^2.7",
-        "wikimedia/ip-set": "^2.1"
+        "wikimedia/ip-utils": "^4.0.1 || ^5.0 || ^6.0"
     },
     "require-dev": {
         "amphp/phpunit-util": "^1.3",
